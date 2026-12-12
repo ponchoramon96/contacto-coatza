@@ -1,211 +1,373 @@
 {
   "coatzacoalcos": [
     {
-      "titulo": "En cumplimiento del compromiso asumido por la gobernadora Rocío Nahle García, el Gobierno de Veracruz realizó en tiempo ",
-      "fuente": "Municipio Sur",
+      "titulo": "Después de 50 años,  Pedro Miguel Rosaldo  pavimenta la última calle  pendiente de Puerto México",
+      "fuente": "Liberal Coatza",
       "categoria": "coatzacoalcos",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://municipiosur.com/2026/12/11/en-cumplimiento-del-compromiso-asumido-por-la-gobernadora-rocio-nahle-garcia-el-gobierno-de-veracruz-realizo-en-tiempo-y-forma-el-pago-correspondiente-a-la-primera-quincena-de-diciembre-y-la-primera/",
-      "imagen": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800",
-      "prioridad": 3
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/despues-de-50-anos-pedro-miguel-rosaldo-pavimenta-la-ultima-calle-pendiente-de-puerto-mexico/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 2
     },
     {
-      "titulo": "Registra Veracruz reducción del 10.9% en el delito de robo con violencia",
-      "fuente": "Municipio Sur",
+      "titulo": "Parroquia San Pedro Apóstol  anuncia eucaristías en honor  a la Virgen de Guadalupe",
+      "fuente": "Liberal Coatza",
       "categoria": "coatzacoalcos",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://municipiosur.com/2026/12/11/registra-veracruz-reduccion-del-10-9-en-el-delito-de-robo-con-violencia/",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/parroquia-san-pedro-apostol-anuncia-eucaristias-en-honor-a-la-virgen-de-guadalupe/",
       "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Veracruz alcanza máximo histórico de empleo formal con 821 mil 195 puestos de trabajo afiliados al IMSS",
-      "fuente": "Municipio Sur",
+      "titulo": "Rinde Floricela Antonio Sánchez  su Primer Informe de Gobierno  ante habitantes de Hidalgotitlán",
+      "fuente": "Liberal Coatza",
       "categoria": "coatzacoalcos",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://municipiosur.com/2026/12/11/veracruz-alcanza-maximo-historico-de-empleo-formal-con-821-mil-195-puestos-de-trabajo-afiliados-al-imss/",
-      "imagen": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "SSP desplegará alrededor de 2 mil elementos durante Operativo Vacaciones Seguras",
-      "fuente": "Municipio Sur",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://municipiosur.com/2026/12/11/ssp-desplegara-alrededor-de-2-mil-elementos-durante-operativo-vacaciones-seguras/",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/rinde-floricela-antonio-sanchez-su-primer-informe-de-gobierno-ante-habitantes-de-hidalgotitlan/",
       "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Donde antes llegaban pocos apoyos, hoy Abrigando Corazones lleva alimento y abrigo",
+      "titulo": "Lenin Yuri Córdova, papá de  Lenin Salvador, promovió un  amparo; juzgado desechó parcialmente la demanda",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/lenin-yuri-cordova-papa-de-lenin-salvador-promovio-un-amparo-juzgado-desecho-parcialmente-la-demanda/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Velan restos mortales  de Tito Ramírez García  en su pueblo natal",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/velan-restos-mortales-de-tito-ramirez-garcia-en-su-pueblo-natal/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Ejecutan a otro masculino en la colonia Popular Morelos",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/ejecutan-a-otro-masculino-en-la-colonia-popular-morelos/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Notifican a propietarios  de autos maceta en tres  colonias de Minatitlán",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/notifican-a-propietarios-de-autos-maceta-en-tres-colonias-de-minatitlan/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Esperan modernización  del Hospital IMSS- Bienestar",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/esperan-modernizacion-del-hospital-imss-bienestar/",
+      "imagen": "https://images.unsplash.com/photo-1542596594-649edbc13630?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Álvaro Ruiz Pimentel reúne  respaldo de afiliados para  dirigir la CMIC Veracruz-Sur",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/alvaro-ruiz-pimentel-reune-respaldo-de-afiliados-para-dirigir-la-cmic-veracruz-sur/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "¡DA CLIC PARA LEER NUESTRA EDICIÓN DEL DÍA!",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/da-clic-para-leer-nuestra-edicion-del-dia/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Inicia Festival de Navidad en Xalapa con la inauguración de la pista de hielo gratuita",
       "fuente": "Municipio Sur",
       "categoria": "coatzacoalcos",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://municipiosur.com/2026/12/11/donde-antes-llegaban-pocos-apoyos-hoy-abrigando-corazones-lleva-alimento-y-abrigo/",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://municipiosur.com/2026/12/12/inicia-festival-de-navidad-en-xalapa-con-la-inauguracion-de-la-pista-de-hielo-gratuita-2/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Ivan Ordaz Aréchiga, afirma que Álvaro Ruiz Pimentel cuenta con el apoyo de los socios de la CMIC para ser el nuevo titu",
+      "fuente": "Municipio Sur",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://municipiosur.com/2026/12/12/ivan-ordaz-arechiga-afirma-que-alvaro-ruiz-pimentel-cuenta-con-el-apoyo-de-los-socios-de-la-cmic-para-ser-el-nuevo-titular-del-organismo-su-experiencia-empresarial-dara-continuidad-a-los-proyectos/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "¡¡Calle Pavimentada!!",
+      "fuente": "Municipio Sur",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://municipiosur.com/2026/12/12/calle-pavimentada/",
       "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
       "prioridad": 1
     }
   ],
   "veracruz": [
     {
-      "titulo": "Exhorta alcaldesa de Veracruz a evitar la venta y uso de pirotecnia durante las fiestas decembrinas",
+      "titulo": "Bajo la lluvia, madres buscadoras adornan el Árbol de la Esperanza en Coatzacoalcos",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://golpepolitico.com/2026/12/11/exhorta-alcaldesa-de-veracruz-a-evitar-la-venta-y-uso-de-pirotecnia-durante-las-fiestas-decembrinas/",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://golpepolitico.com/2026/12/12/bajo-la-lluvia-madres-buscadoras-adornan-el-arbol-de-la-esperanza-en-coatzacoalcos/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 2
+    },
+    {
+      "titulo": "Ayuntamiento de Veracruz realiza trabajos de bacheo en las inmediaciones del mercado Hidalgo",
+      "fuente": "Golpe Politico",
+      "categoria": "veracruz",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://golpepolitico.com/2026/12/12/ayuntamiento-de-veracruz-realiza-trabajos-de-bacheo-en-las-inmediaciones-del-mercado-hidalgo/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 2
+    },
+    {
+      "titulo": "Con mariachi y convivios, locatarios del Mercado Coatzacoalcos celebran a la Virgen de Guadalupe",
+      "fuente": "Golpe Politico",
+      "categoria": "veracruz",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://golpepolitico.com/2026/12/12/con-mariachi-y-convivios-locatarios-del-mercado-coatzacoalcos-celebran-a-la-virgen-de-guadalupe/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 2
+    },
+    {
+      "titulo": "Alerta alcalde de La Antigua por cobros indebidos a comerciantes y taxistas de Cardel",
+      "fuente": "Golpe Politico",
+      "categoria": "veracruz",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://golpepolitico.com/2026/12/12/alerta-alcalde-de-la-antigua-por-cobros-indebidos-a-comerciantes-y-taxistas-de-cardel/",
       "imagen": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800",
       "prioridad": 2
     },
     {
-      "titulo": "Reportan manchas aceitosas en playa de Coatzacoalcos; piden verificar posible contaminación",
+      "titulo": "Invita Ayuntamiento a disfrutar de la oferta turística, cultural y recreativa de Xalapa y la región",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://golpepolitico.com/2026/12/11/reportan-manchas-aceitosas-en-playa-de-coatzacoalcos-piden-verificar-posible-contaminacion/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://golpepolitico.com/2026/12/12/invita-ayuntamiento-a-disfrutar-de-la-oferta-turistica-cultural-y-recreativa-de-xalapa-y-la-region/",
+      "imagen": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=800",
       "prioridad": 2
     },
     {
-      "titulo": "La Internet deja de ser solo para humanos",
-      "fuente": "Jornada Veracruz",
+      "titulo": "Después de 50 años,  Pedro Miguel Rosaldo  pavimenta la última calle  pendiente de Puerto México",
+      "fuente": "Liberal del Sur",
       "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://jornadaveracruz.com.mx/web-agentica-inteligencia-artificial-agentes-autonomos/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Académicos de la UV rechazan controles biométricos de asistencia",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://jornadaveracruz.com.mx/academicos-uv-rechazan-controles-biometricos/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Aumentan casos y decesos por influenza estacional: SS",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://jornadaveracruz.com.mx/aumentan-casos-muertes-influenza-mexico-2026/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Fortín despliega más de 90 elementos para el operativo Guadalupe-Reyes 2026",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://jornadaveracruz.com.mx/fortin-operativo-guadalupe-reyes-2026/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "El Puerto liquida deuda bursátil y amplía servicios básicos para toda la ciudadanía",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://jornadaveracruz.com.mx/veracruz-liquida-deuda-bursatil-amplia-servicios-publicos/",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/despues-de-50-anos-pedro-miguel-rosaldo-pavimenta-la-ultima-calle-pendiente-de-puerto-mexico/",
       "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
+      "prioridad": 2
     },
     {
-      "titulo": "Inhabilitan por 10 años a exfuncionario de Hacienda de Veracruz tras fallo de Trijaev",
+      "titulo": "Manuel Huerta y la cuota con la historia del Clan Yunes",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://jornadaveracruz.com.mx/inhabilitan-exfuncionario-hacienda-veracruz-trijaev/",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://jornadaveracruz.com.mx/manuel-huerta-clan-yunes-morena/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Embisten a peregrinos de Yanga y Omealca",
+      "titulo": "Ciudad industrial ‘Bruno Pagliai’, en mal estado por falta de mantenimiento, acusan",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://jornadaveracruz.com.mx/embisten-peregrinos-yanga-omealca-autopista/",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://jornadaveracruz.com.mx/deterioro-parque-industrial-bruno-pagliai-veracruz/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Clausuran gasolinera en Nogales tras 15 años de litigio; Trijaev resolvió a favor de vecinos",
+      "titulo": "OPLE, a la espera de que el Congreso apruebe presupuesto 2027: presidenta",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://jornadaveracruz.com.mx/clausuran-gasolinera-nogales-litigio-vecinos/",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://jornadaveracruz.com.mx/ople-veracruz-recorte-presupuesto-2027/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "IMSS Veracruz Sur mantiene proyecto de nuevo hospital de Oncología en Córdoba",
+      "titulo": "Retienen a personal estatal de Sedesol y PC tras entrega de apoyos en Atlahuilco",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://jornadaveracruz.com.mx/imss-nuevo-hospital-oncologia-cordoba-veracruz/",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://jornadaveracruz.com.mx/retienen-personal-sedesol-proteccion-civil-atlahuilco/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Inauguran hoy pista de hielo gratuita en el parque Juárez de Xalapa",
-      "fuente": "Golpe Politico",
+      "titulo": "Expansión de turismo en la región Altas Montañas favorece alojamiento en apps",
+      "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://golpepolitico.com/2026/12/11/1-inauguran-hoy-pista-de-hielo-gratuita-en-el-parque-juarez-de-xalapa/",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://jornadaveracruz.com.mx/crece-oferta-airbnb-orizaba-altas-montanas/",
+      "imagen": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Fallece un peregrino en choque múltiple",
+      "fuente": "Jornada Veracruz",
+      "categoria": "veracruz",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://jornadaveracruz.com.mx/accidente-peregrinos-autopista-puebla-orizaba/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "“Besito” entre motocicleta y automóvil en calles de Xalapa; no hubo lesionados",
-      "fuente": "Golpe Politico",
+      "titulo": "Piden tarifa preferencial en los Atenas y similares",
+      "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://golpepolitico.com/2026/12/11/besito-entre-motocicleta-y-automovil-en-calles-de-xalapa-no-hubo-lesionados/",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://jornadaveracruz.com.mx/tarifa-preferencial-transporte-veracruz/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Daniela Griego inaugura obra de pavimentación en la colonia Revolución",
-      "fuente": "Golpe Politico",
+      "titulo": "Balean a adulto mayor para robarle $180 mil",
+      "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://golpepolitico.com/2026/12/11/daniela-griego-inaugura-obra-de-pavimentacion-en-la-colonia-revolucion/",
-      "imagen": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Atienden autoridades de Alvarado caso de maltrato animal en la colonia Heron Proal",
-      "fuente": "Golpe Politico",
-      "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://golpepolitico.com/2026/12/11/atienden-autoridades-de-alvarado-caso-de-maltrato-animal-en-la-colonia-heron-proal/",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://jornadaveracruz.com.mx/balean-a-cuentahabiente-tras-retirar-180-mil-pesos-veracruz/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Detención de Edgar Giovanni “N” “El Guacho”, deriva en tres cateos y aseguramiento de equipo táctico en Naranjos",
+      "titulo": "Perote invita a familias a participar en la Carrera Navideña 5K",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://golpepolitico.com/2026/12/11/detencion-de-edgar-giovanni-n-el-guacho-deriva-en-tres-cateos-y-aseguramiento-de-equipo-tactico-en-naranjos/",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://golpepolitico.com/2026/12/12/perote-invita-a-familias-a-participar-en-la-carrera-navidena-5k/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Protección Civil de Coatepec refuerza operativo ante el paso de peregrinos rumbo a Xalapa",
+      "titulo": "Mil Mujeres por Xalapa inicia colecta de juguetes para niñas y niños de colonias vulnerables",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://golpepolitico.com/2026/12/11/proteccion-civil-de-coatepec-refuerza-operativo-ante-el-paso-de-peregrinos-rumbo-a-xalapa/",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://golpepolitico.com/2026/12/12/mil-mujeres-por-xalapa-inicia-colecta-de-juguetes-para-ninas-y-ninos-de-colonias-vulnerables/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Madres buscadoras de Orizaba-Córdoba se reúnen con el EZLN en Xalapa",
+      "titulo": "Roban tractocamión en la autopista México-Veracruz y desconocen paradero del chofer",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-12 00:03",
-      "url": "https://golpepolitico.com/2026/12/11/madres-buscadoras-de-orizaba-cordoba-se-reunen-con-el-ezln-en-xalapa/",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://golpepolitico.com/2026/12/12/roban-tractocamion-en-la-autopista-mexico-veracruz-y-desconocen-paradero-del-chofer/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Inaugurarán este lunes la Casa de Día para el Adulto Mayor en Actopan",
+      "fuente": "Golpe Politico",
+      "categoria": "veracruz",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://golpepolitico.com/2026/12/12/inauguraran-este-lunes-la-casa-de-dia-para-el-adulto-mayor-en-actopan/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Colapso de puente deja incomunicados a casi 70 ejidos en Las Choapas",
+      "fuente": "Golpe Politico",
+      "categoria": "veracruz",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://golpepolitico.com/2026/12/12/colapso-de-puente-deja-incomunicados-a-casi-70-ejidos-en-las-choapas/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Parroquia San Pedro Apóstol  anuncia eucaristías en honor  a la Virgen de Guadalupe",
+      "fuente": "Liberal del Sur",
+      "categoria": "veracruz",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/parroquia-san-pedro-apostol-anuncia-eucaristias-en-honor-a-la-virgen-de-guadalupe/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Rinde Floricela Antonio Sánchez  su Primer Informe de Gobierno  ante habitantes de Hidalgotitlán",
+      "fuente": "Liberal del Sur",
+      "categoria": "veracruz",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/rinde-floricela-antonio-sanchez-su-primer-informe-de-gobierno-ante-habitantes-de-hidalgotitlan/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Lenin Yuri Córdova, papá de  Lenin Salvador, promovió un  amparo; juzgado desechó parcialmente la demanda",
+      "fuente": "Liberal del Sur",
+      "categoria": "veracruz",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/lenin-yuri-cordova-papa-de-lenin-salvador-promovio-un-amparo-juzgado-desecho-parcialmente-la-demanda/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Velan restos mortales  de Tito Ramírez García  en su pueblo natal",
+      "fuente": "Liberal del Sur",
+      "categoria": "veracruz",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/velan-restos-mortales-de-tito-ramirez-garcia-en-su-pueblo-natal/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Ejecutan a otro masculino en la colonia Popular Morelos",
+      "fuente": "Liberal del Sur",
+      "categoria": "veracruz",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/ejecutan-a-otro-masculino-en-la-colonia-popular-morelos/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Notifican a propietarios  de autos maceta en tres  colonias de Minatitlán",
+      "fuente": "Liberal del Sur",
+      "categoria": "veracruz",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/notifican-a-propietarios-de-autos-maceta-en-tres-colonias-de-minatitlan/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Esperan modernización  del Hospital IMSS- Bienestar",
+      "fuente": "Liberal del Sur",
+      "categoria": "veracruz",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/esperan-modernizacion-del-hospital-imss-bienestar/",
+      "imagen": "https://images.unsplash.com/photo-1542596594-649edbc13630?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Álvaro Ruiz Pimentel reúne  respaldo de afiliados para  dirigir la CMIC Veracruz-Sur",
+      "fuente": "Liberal del Sur",
+      "categoria": "veracruz",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/alvaro-ruiz-pimentel-reune-respaldo-de-afiliados-para-dirigir-la-cmic-veracruz-sur/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "¡DA CLIC PARA LEER NUESTRA EDICIÓN DEL DÍA!",
+      "fuente": "Liberal del Sur",
+      "categoria": "veracruz",
+      "fecha": "2026-12-12 22:51",
+      "url": "https://liberal.com.mx/da-clic-para-leer-nuestra-edicion-del-dia/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     }
