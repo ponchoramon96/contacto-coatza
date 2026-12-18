@@ -1,11 +1,47 @@
 {
   "coatzacoalcos": [
     {
-      "titulo": "Aumentará a nueve  pesos el pasaje de  lanchas entre Coatza y Villa Allende",
+      "titulo": "Hasta seis bodas diarias  registra Coatzacoalcos  durante el mes de diciembre",
       "fuente": "Liberal Coatza",
       "categoria": "coatzacoalcos",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://liberal.com.mx/aumentara-a-nueve-pesos-el-pasaje-de-lanchas-entre-coatza-y-villa-allende/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/hasta-seis-bodas-diarias-registra-coatzacoalcos-durante-el-mes-de-diciembre/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 2
+    },
+    {
+      "titulo": "Habitantes de la colonia Frutos de la Revolución de Coatzacoalcos, por años, han padecido del caos vial que provocan los",
+      "fuente": "Municipio Sur",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://municipiosur.com/2026/12/18/habitantes-de-la-colonia-frutos-de-la-revolucion-de-coatzacoalcos-por-anos-han-padecido-del-caos-vial-que-provocan-los-operadores-de-unidades-de-carga-pesada-sobre-la-avenida-articulo-127-conocida/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 2
+    },
+    {
+      "titulo": "Reubican predio para  CRIT de Minatitlán",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/reubican-predio-para-crit-de-minatitlan/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Aprobado, el calendario  para las comparecencias  de organismos autónomos",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/aprobado-el-calendario-para-las-comparecencias-de-organismos-autonomos/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "‘En Veracruz trabajamos para  garantizar los derechos de las  niñas, niños y adolescentes’",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/en-veracruz-trabajamos-para-garantizar-los-derechos-de-las-ninas-ninos-y-adolescentes/",
       "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
       "prioridad": 1
     },
@@ -13,144 +49,117 @@
       "titulo": "¡DA CLIC PARA LEER NUESTRA EDICIÓN DEL DÍA!",
       "fuente": "Liberal Coatza",
       "categoria": "coatzacoalcos",
-      "fecha": "2026-12-17 22:37",
+      "fecha": "2026-12-18 13:32",
       "url": "https://liberal.com.mx/da-clic-para-leer-nuestra-edicion-del-dia/",
       "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Sorprenden a guardias  de seguridad robando  comercios en Acayucan",
+      "titulo": "Emite SEV lineamientos  para regularizar los establecimientos de  consumo escolar",
       "fuente": "Liberal Coatza",
       "categoria": "coatzacoalcos",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://liberal.com.mx/sorprenden-a-guardias-de-seguridad-robando-comercios-en-acayucan/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/emite-sev-lineamientos-para-regularizar-los-establecimientos-de-consumo-escolar/",
       "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Armoniza Congreso la  Constitución local con  disposiciones de soberanía",
+      "titulo": "Suma 21 años de magia  decembrina haciendo piñatas",
       "fuente": "Liberal Coatza",
       "categoria": "coatzacoalcos",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://liberal.com.mx/armoniza-congreso-la-constitucion-local-con-disposiciones-de-soberania/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/suma-21-anos-de-magia-decembrina-haciendo-pinatas/",
       "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Agricultura y ganadería recibirán hasta un 70 % más para el 2027",
+      "titulo": "Rehabilitación y puente  peatonal en Las Matas",
       "fuente": "Liberal Coatza",
       "categoria": "coatzacoalcos",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://liberal.com.mx/agricultura-y-ganaderia-recibiran-hasta-un-70-mas-para-el-2027/",
-      "imagen": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=800",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/rehabilitacion-y-puente-peatonal-en-las-matas/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Aprueba LXVII Legislatura el  Presupuesto de Egresos para 2027",
+      "titulo": "Migrantes permanecieron  24 horas privados de su  libertad en los límites  de Veracruz y Tabasco",
       "fuente": "Liberal Coatza",
       "categoria": "coatzacoalcos",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://liberal.com.mx/aprueba-lxvii-legislatura-el-presupuesto-de-egresos-para-2027/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/migrantes-permanecieron-24-horas-privados-de-su-libertad-en-los-limites-de-veracruz-y-tabasco/",
       "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "GN, Sedena y Policia Municipal refuerzan seguridad en la sierra",
+      "titulo": "Parroquia de Nuestra  Señora del Carmen  dedica su primera  posada a los abuelitos",
       "fuente": "Liberal Coatza",
       "categoria": "coatzacoalcos",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://liberal.com.mx/gn-sedena-y-policia-municipal-refuerzan-seguridad-en-la-sierra/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Luto en Delegación de  Tránsito de Cosolea por el fallecimiento del  moto patrullero Rey David",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://liberal.com.mx/luto-en-delegacion-de-transito-de-cosolea-por-el-fallecimiento-del-moto-patrullero-rey-david/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "¿Y si no dejó testamento? así se reparte por ¿Qué es la sucesión intestamentaria y qué debes hacer?",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://liberal.com.mx/y-si-no-dejo-testamento-asi-se-reparte-por-que-es-la-sucesion-intestamentaria-y-que-debes-hacer/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "La SECVER ofrece una velada mágica con Nico Castro: Raíz, son y tradición",
-      "fuente": "Municipio Sur",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://municipiosur.com/2026/12/17/la-secver-ofrece-una-velada-magica-con-nico-castro-raiz-son-y-tradicion/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Cristiano Ronaldo está muy cerca de alcanzar los nueve mil goles",
-      "fuente": "Municipio Sur",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://municipiosur.com/2026/12/17/cristiano-ronaldo-esta-muy-cerca-de-alcanzar-los-nueve-mil-goles/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "No habrá ampliación de equipos para el próximo Mundial 2030",
-      "fuente": "Municipio Sur",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://municipiosur.com/2026/12/17/no-habra-ampliacion-de-equipos-para-el-proximo-mundial-2030/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Expulsan a dos jugadores tras agresiva pelea durante los Octavos de Final de la Copa de Italia",
-      "fuente": "Municipio Sur",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://municipiosur.com/2026/12/17/expulsan-a-dos-jugadores-tras-agresiva-pelea-durante-los-octavos-de-final-de-la-copa-de-italia/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "¿Cuánto dinero gano el creador de “La Mansión VIP” en se segunda temporada?",
-      "fuente": "Municipio Sur",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://municipiosur.com/2026/12/17/cuanto-dinero-gano-el-creador-de-la-mansion-vip-en-se-segunda-temporada/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/parroquia-de-nuestra-senora-del-carmen-dedica-su-primera-posada-a-los-abuelitos/",
       "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
       "prioridad": 1
     }
   ],
   "veracruz": [
     {
-      "titulo": "Alcalde de Tantoyuca reconoce que aún hay desafíos por atender tras su primer año de gobierno",
+      "titulo": "Ayuntamiento de Poza Rica retomó las jornadas de atención ciudadana",
+      "fuente": "Jornada Veracruz",
+      "categoria": "veracruz",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://jornadaveracruz.com.mx/dia-del-pueblo-colonia-petromex/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 2
+    },
+    {
+      "titulo": "El tesorero municipal de Tantoyuca, Jesús Gilberto Lince Kelly, afirmó que las finanzas de la administración encabezada ",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://golpepolitico.com/2026/12/17/alcalde-de-tantoyuca-reconoce-que-aun-hay-desafios-por-atender-tras-su-primer-ano-de-gobierno/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://golpepolitico.com/2026/12/18/el-tesorero-municipal-de-tantoyuca-jesus-gilberto-lince-kelly-afirmo-que-las-finanzas-de-la-administracion-encabezada-por-el-alcalde-roberto-san-roman-solana-se-mantienen-sanas/",
       "imagen": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800",
       "prioridad": 2
     },
     {
-      "titulo": "Alcalde destaca labor de agentes municipales y personal del Ayuntamiento de Tantoyuca",
+      "titulo": "El alcalde de Úrsulo Galván, Pedro de Jesús Rosado Guzmán, enfrentó el reto de encaminar un gobierno marcado por la cont",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://golpepolitico.com/2026/12/17/alcalde-destaca-labor-de-agentes-municipales-y-personal-del-ayuntamiento-de-tantoyuca/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://golpepolitico.com/2026/12/17/el-alcalde-de-ursulo-galvan-pedro-de-jesus-rosado-guzman-enfrento-el-reto-de-encaminar-un-gobierno-marcado-por-la-controversia-y-llevarlo-a-los-resultados/",
       "imagen": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800",
       "prioridad": 2
+    },
+    {
+      "titulo": "Hasta seis bodas diarias  registra Coatzacoalcos  durante el mes de diciembre",
+      "fuente": "Liberal del Sur",
+      "categoria": "veracruz",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/hasta-seis-bodas-diarias-registra-coatzacoalcos-durante-el-mes-de-diciembre/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 2
+    },
+    {
+      "titulo": "Participa Congreso en informe de labores en Coatzintla",
+      "fuente": "Jornada Veracruz",
+      "categoria": "veracruz",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://jornadaveracruz.com.mx/congreso-informe-labores-alcalde-coatzintla-2026/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Diálogo y análisis responsable, elementos clave de la productividad legislativa",
+      "fuente": "Jornada Veracruz",
+      "categoria": "veracruz",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://jornadaveracruz.com.mx/congreso-veracruz-45-decretos-periodo-legislativo-2026/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
     },
     {
       "titulo": "Pemex, con atribuciones para atender la demanda de recuperación salarial: SHCP",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
+      "fecha": "2026-12-18 13:32",
       "url": "https://jornadaveracruz.com.mx/pemex-recuperacion-salarial-tecnicos-profesionistas-untypp/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
@@ -159,7 +168,7 @@
       "titulo": "Cuenta Silem García con ficha roja de Interpol",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
+      "fecha": "2026-12-18 13:32",
       "url": "https://jornadaveracruz.com.mx/silem-garcia-pena-ficha-roja-interpol-extradicion/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
@@ -168,116 +177,98 @@
       "titulo": "Atienden reporte y aseguran pirotecnia en Pacho Viejo",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
+      "fecha": "2026-12-18 13:32",
       "url": "https://jornadaveracruz.com.mx/aseguran-pirotecnia-pacho-viejo-coatepec/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Acusan paterfamilias supuestas amenazas de SEV a maestros por toma de la escuela",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://jornadaveracruz.com.mx/padres-acusan-amenazas-sev-maestros-secundaria-ciudad-mendoza/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Ataque armado deja tres fallecidos y dos lesionados en el municipio de Oteapan",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://jornadaveracruz.com.mx/violencia-oteapan-tres-muertos-dos-lesionados/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Vecinos de Los Berros cuestionan apertura de tienda Chedraui y exigen revisar los permisos",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://jornadaveracruz.com.mx/vecinos-los-berros-cuestionan-tienda-chedraui-xalapa/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Detienen a hombre y aseguran varios kilos de presunta marihuana, en Xalapa",
+      "titulo": "Revisa Consejo de Planeación para el Desarrollo Municipal avances en materia hídrica y urbanismo en Xalapa",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://golpepolitico.com/2026/12/17/detienen-a-hombre-y-aseguran-varios-kilos-de-presunta-marihuana-en-xalapa/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://golpepolitico.com/2026/12/18/revisa-consejo-de-planeacion-para-el-desarrollo-municipal-avances-en-materia-hidrica-y-urbanismo-en-xalapa/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Adulta mayor se desvanece al interior de una farmacia en el centro de Xalapa",
+      "titulo": "Choque entre particular y taxi deja daños materiales en Puente Nacional",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://golpepolitico.com/2026/12/17/adulta-mayor-se-desvanece-al-interior-de-una-farmacia-en-el-centro-de-xalapa/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://golpepolitico.com/2026/12/17/choque-entre-particular-y-taxi-deja-danos-materiales-en-puente-nacional/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Aseguran 92 máquinas tragamonedas en Xalapa y Coatepec por presunta extorsión a comerciantes",
+      "titulo": "Pedro Rosado destaca liquidación de deuda bursátil y 19.5 mdp en obra pública durante su primer informe",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://golpepolitico.com/2026/12/17/aseguran-92-maquinas-tragamonedas-en-xalapa-y-coatepec-por-presunta-extorsion-a-comerciantes/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://golpepolitico.com/2026/12/17/pedro-rosado-destaca-liquidacion-de-deuda-bursatil-y-19-5-mdp-en-obra-publica-durante-su-primer-informe/",
+      "imagen": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Entrega Daniela Griego equipamiento a la Policía Municipal de Xalapa",
+      "fuente": "Golpe Politico",
+      "categoria": "veracruz",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://golpepolitico.com/2026/12/17/entrega-daniela-griego-equipamiento-a-la-policia-municipal-de-xalapa/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "El veracruzano Abraham buscaba trabajo en Dubái y lo llevaron a la guerra contra Ucrania; su familia clama por ayuda",
+      "titulo": "Incendian motocicleta tras presunta discusión de pareja en Lomas de Río Medio 4, en Veracruz",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://golpepolitico.com/2026/12/17/el-veracruzano-abraham-buscaba-trabajo-en-dubai-y-lo-llevaron-a-la-guerra-contra-ucrania-su-familia-clama-por-ayuda/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://golpepolitico.com/2026/12/17/incendian-motocicleta-tras-presunta-discusion-de-pareja-en-lomas-de-rio-medio-4-en-veracruz/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "“Los retos se enfrentan de frente”: Roberto San Román habla de los desafíos en Tantoyuca",
+      "titulo": "Muere Alicia, conocida como “Malicia”, afuera del Hospital Regional de Xalapa",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://golpepolitico.com/2026/12/17/los-retos-se-enfrentan-de-frente-roberto-san-roman-habla-de-los-desafios-en-tantoyuca/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://golpepolitico.com/2026/12/17/muere-alicia-conocida-como-malicia-afuera-del-hospital-regional-de-xalapa/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Diálogo y análisis responsable, elementos clave de la productividad legislativa",
+      "titulo": "Incendio destruye vivienda en Martínez de la Torre; vecinos señalan que habría sido provocado",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://golpepolitico.com/2026/12/17/dialogo-y-analisis-responsable-elementos-clave-de-la-productividad-legislativa/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://golpepolitico.com/2026/12/17/incendio-destruye-vivienda-en-martinez-de-la-torre-vecinos-senalan-que-habria-sido-provocado/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Samanta Díaz presenta su Primer Informe al frente del DIF Municipal de Tantoyuca",
-      "fuente": "Golpe Politico",
-      "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://golpepolitico.com/2026/12/17/samanta-diaz-presenta-su-primer-informe-al-frente-del-dif-municipal-de-tantoyuca/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Aguacateros veracruzanos piden apoyo ante bajos precios y altos costos",
-      "fuente": "Golpe Politico",
-      "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://golpepolitico.com/2026/12/17/aguacateros-veracruzanos-piden-apoyo-ante-bajos-precios-y-altos-costos/",
-      "imagen": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Aumentará a nueve  pesos el pasaje de  lanchas entre Coatza y Villa Allende",
+      "titulo": "Reubican predio para  CRIT de Minatitlán",
       "fuente": "Liberal del Sur",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://liberal.com.mx/aumentara-a-nueve-pesos-el-pasaje-de-lanchas-entre-coatza-y-villa-allende/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/reubican-predio-para-crit-de-minatitlan/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Aprobado, el calendario  para las comparecencias  de organismos autónomos",
+      "fuente": "Liberal del Sur",
+      "categoria": "veracruz",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/aprobado-el-calendario-para-las-comparecencias-de-organismos-autonomos/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "‘En Veracruz trabajamos para  garantizar los derechos de las  niñas, niños y adolescentes’",
+      "fuente": "Liberal del Sur",
+      "categoria": "veracruz",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/en-veracruz-trabajamos-para-garantizar-los-derechos-de-las-ninas-ninos-y-adolescentes/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
@@ -285,71 +276,53 @@
       "titulo": "¡DA CLIC PARA LEER NUESTRA EDICIÓN DEL DÍA!",
       "fuente": "Liberal del Sur",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
+      "fecha": "2026-12-18 13:32",
       "url": "https://liberal.com.mx/da-clic-para-leer-nuestra-edicion-del-dia/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Sorprenden a guardias  de seguridad robando  comercios en Acayucan",
+      "titulo": "Emite SEV lineamientos  para regularizar los establecimientos de  consumo escolar",
       "fuente": "Liberal del Sur",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://liberal.com.mx/sorprenden-a-guardias-de-seguridad-robando-comercios-en-acayucan/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/emite-sev-lineamientos-para-regularizar-los-establecimientos-de-consumo-escolar/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Armoniza Congreso la  Constitución local con  disposiciones de soberanía",
+      "titulo": "Suma 21 años de magia  decembrina haciendo piñatas",
       "fuente": "Liberal del Sur",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://liberal.com.mx/armoniza-congreso-la-constitucion-local-con-disposiciones-de-soberania/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/suma-21-anos-de-magia-decembrina-haciendo-pinatas/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Agricultura y ganadería recibirán hasta un 70 % más para el 2027",
+      "titulo": "Rehabilitación y puente  peatonal en Las Matas",
       "fuente": "Liberal del Sur",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://liberal.com.mx/agricultura-y-ganaderia-recibiran-hasta-un-70-mas-para-el-2027/",
-      "imagen": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Aprueba LXVII Legislatura el  Presupuesto de Egresos para 2027",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://liberal.com.mx/aprueba-lxvii-legislatura-el-presupuesto-de-egresos-para-2027/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/rehabilitacion-y-puente-peatonal-en-las-matas/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "GN, Sedena y Policia Municipal refuerzan seguridad en la sierra",
+      "titulo": "Migrantes permanecieron  24 horas privados de su  libertad en los límites  de Veracruz y Tabasco",
       "fuente": "Liberal del Sur",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://liberal.com.mx/gn-sedena-y-policia-municipal-refuerzan-seguridad-en-la-sierra/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/migrantes-permanecieron-24-horas-privados-de-su-libertad-en-los-limites-de-veracruz-y-tabasco/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Luto en Delegación de  Tránsito de Cosolea por el fallecimiento del  moto patrullero Rey David",
+      "titulo": "Parroquia de Nuestra  Señora del Carmen  dedica su primera  posada a los abuelitos",
       "fuente": "Liberal del Sur",
       "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://liberal.com.mx/luto-en-delegacion-de-transito-de-cosolea-por-el-fallecimiento-del-moto-patrullero-rey-david/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "¿Y si no dejó testamento? así se reparte por ¿Qué es la sucesión intestamentaria y qué debes hacer?",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-17 22:37",
-      "url": "https://liberal.com.mx/y-si-no-dejo-testamento-asi-se-reparte-por-que-es-la-sucesion-intestamentaria-y-que-debes-hacer/",
+      "fecha": "2026-12-18 13:32",
+      "url": "https://liberal.com.mx/parroquia-de-nuestra-senora-del-carmen-dedica-su-primera-posada-a-los-abuelitos/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     }
