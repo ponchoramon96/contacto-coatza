@@ -1,120 +1,48 @@
 {
   "coatzacoalcos": [
     {
-      "titulo": "Colonia López Mateos tendrá  más pavimentación y conexión  intercolonias: Pedro Miguel",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/colonia-lopez-mateos-tendra-mas-pavimentacion-y-conexion-intercolonias-pedro-miguel/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 2
-    },
-    {
-      "titulo": "Jubilados de las secciones  10 y 23 piden cuentas claras",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/jubilados-de-las-secciones-10-y-23-piden-cuentas-claras/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Emprendedores dejaron  de pagar 216 mil pesos  por espacios de venta  durante 2026: Regidor",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/emprendedores-dejaron-de-pagar-216-mil-pesos-por-espacios-de-venta-durante-2026-regidor/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Alumnos del CAM 26  participan en La Rama",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/alumnos-del-cam-26-participan-en-la-rama/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Empresas que incumplan  con el aguinaldo pueden  enfrentar multas; trabajadores  tienen derecho a reclamar",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/empresas-que-incumplan-con-el-aguinaldo-pueden-enfrentar-multas-trabajadores-tienen-derecho-a-reclamar/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Vecinos de la López Mateos celebran nueva cancha",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/vecinos-de-la-lopez-mateos-celebran-nueva-cancha/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Inauguran cancha deportiva rehabilitada en la colonia Adolfo López Mateos",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/inauguran-cancha-deportiva-rehabilitada-en-la-colonia-adolfo-lopez-mateos/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Capacita Salud a personal  de las 11 jurisdicciones  sanitarias para 2027",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/capacita-salud-a-personal-de-las-11-jurisdicciones-sanitarias-para-2027/",
-      "imagen": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Rosa Aurora Rodríguez Caamaño obtiene doctorado en Administración",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/rosa-aurora-rodriguez-caamano-obtiene-doctorado-en-administracion/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Facilitan el cruce de río de comunidades  rurales con panguita",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/facilitan-el-cruce-de-rio-de-comunidades-rurales-con-panguita/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "La Casa del Migrante “Santa Faustina” realizará una posada para migrantes. Con esta celebración se busca compartir las t",
+      "titulo": "Lleva Abrigando Corazones cobijo y esperanza a comunidades apartadas con más de 5 mil apoyos",
       "fuente": "Municipio Sur",
       "categoria": "coatzacoalcos",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://municipiosur.com/2026/12/19/la-casa-del-migrante-santa-faustina-realizara-una-posada-para-migrantes-con-esta-celebracion-se-busca-compartir-las-tradiciones-navidenas-mexicanas-con-quienes-atraviesan-por-el-sur/",
+      "fecha": "2026-12-19 21:48",
+      "url": "https://municipiosur.com/2026/12/19/lleva-abrigando-corazones-cobijo-y-esperanza-a-comunidades-apartadas-con-mas-de-5-mil-apoyos/",
       "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
       "prioridad": 1
     }
   ],
   "veracruz": [
     {
-      "titulo": "Colonia López Mateos tendrá  más pavimentación y conexión  intercolonias: Pedro Miguel",
-      "fuente": "Liberal del Sur",
+      "titulo": "Ayuntamiento de Ixmatlahuacan acompaña a pescadores afectados por ecocidio en El Camarón",
+      "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/colonia-lopez-mateos-tendra-mas-pavimentacion-y-conexion-intercolonias-pedro-miguel/",
+      "fecha": "2026-12-19 21:48",
+      "url": "https://golpepolitico.com/2026/12/19/ayuntamiento-de-ixmatlahuacan-acompana-a-pescadores-afectados-por-ecocidio-en-el-camaron/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 2
+    },
+    {
+      "titulo": "Ayuntamiento de Paso de Ovejas refuerza acciones preventivas contra el dengue",
+      "fuente": "Golpe Politico",
+      "categoria": "veracruz",
+      "fecha": "2026-12-19 21:48",
+      "url": "https://golpepolitico.com/2026/12/19/ayuntamiento-de-paso-de-ovejas-refuerza-acciones-preventivas-contra-el-dengue/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 2
+    },
+    {
+      "titulo": "Veracruz, en tercer sitio de repatriaciones desde los EU en 2026, según Segob",
+      "fuente": "Jornada Veracruz",
+      "categoria": "veracruz",
+      "fecha": "2026-12-19 21:48",
+      "url": "https://jornadaveracruz.com.mx/veracruz-tercer-lugar-repatriaciones-estados-unidos-2026/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
     },
     {
       "titulo": "Estatua dorada, ratos libres y el asiento de en medio",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
+      "fecha": "2026-12-19 21:48",
       "url": "https://jornadaveracruz.com.mx/claudia-sheinbaum-donald-trump-g20-doral/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
@@ -123,7 +51,7 @@
       "titulo": "Productores inconformes logran acuerdo para renovar Unión Ganadera Regional del Sur",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
+      "fecha": "2026-12-19 21:48",
       "url": "https://jornadaveracruz.com.mx/acuerdan-renovacion-union-ganadera-sur-veracruz/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
@@ -132,7 +60,7 @@
       "titulo": "No se puede hacer nada para modificar presupuesto del OPLE: Esteban Bautista",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
+      "fecha": "2026-12-19 21:48",
       "url": "https://jornadaveracruz.com.mx/congreso-descarta-modificar-presupuesto-ople-veracruz-2027/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
@@ -141,7 +69,7 @@
       "titulo": "Uso de IA por parte de alumnos no garantiza aprendizaje: investigador",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
+      "fecha": "2026-12-19 21:48",
       "url": "https://jornadaveracruz.com.mx/inteligencia-artificial-aprendizaje-estudiantes/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
@@ -150,7 +78,7 @@
       "titulo": "Darán a conocer la labor de grupos de AA en los penales",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
+      "fecha": "2026-12-19 21:48",
       "url": "https://jornadaveracruz.com.mx/alcoholicos-anonimos-trabajo-penales-veracruz/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
@@ -159,7 +87,7 @@
       "titulo": "Tras siete años sin corporación propia, Río Blanco cuenta con policía municipal",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
+      "fecha": "2026-12-19 21:48",
       "url": "https://jornadaveracruz.com.mx/rio-blanco-presenta-nueva-policia-municipal/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
@@ -168,7 +96,7 @@
       "titulo": "Soldador de Mina fue reclutado en la guerra en Ucrania: familiares",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
+      "fecha": "2026-12-19 21:48",
       "url": "https://jornadaveracruz.com.mx/abraham-cruz-cordoba-reclutado-rusia-guerra-ucrania/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
@@ -177,188 +105,71 @@
       "titulo": "IPE deposita nómina y aguinaldo a más de 38 mil pensionistas",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
+      "fecha": "2026-12-19 21:48",
       "url": "https://jornadaveracruz.com.mx/ipe-paga-aguinaldo-nomina-38-mil-pensionistas-veracruz/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Informe de la Coalición para los DH advierte riesgo ambiental por ducto Puerta al Sureste",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://jornadaveracruz.com.mx/gasoducto-puerta-al-sureste-riesgos-ambientales-veracruz/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Gilberto Mora apunta a Europa, pero su futuro aún no está definido",
+      "titulo": "DIF de Citlaltépetl entrega apoyos subsidiados para lentes y aparatos auditivos",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://golpepolitico.com/2026/12/19/0-gilberto-mora-apunta-a-europa-pero-su-futuro-aun-no-esta-definido/",
+      "fecha": "2026-12-19 21:48",
+      "url": "https://golpepolitico.com/2026/12/19/dif-de-citlaltepetl-entrega-apoyos-subsidiados-para-lentes-y-aparatos-auditivos/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Árbol de la Esperanza: madres buscadoras recuerdan a sus seres queridos en Xalapa",
+      "titulo": "Perote realiza este sábado las Fiestas de Invierno “Navidad que Abraza”",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://golpepolitico.com/2026/12/19/arbol-de-la-esperanza-madres-buscadoras-recuerdan-a-sus-seres-queridos-en-xalapa/",
+      "fecha": "2026-12-19 21:48",
+      "url": "https://golpepolitico.com/2026/12/19/perote-realiza-este-sabado-las-fiestas-de-invierno-navidad-que-abraza/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Motociclista resulta gravemente lesionada tras colisionar contra camioneta en Amatlán",
+      "titulo": "Tuxpan recibe la gran final del Serial de Pesca de Veracruz con el Torneo de Robalo 2026",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://golpepolitico.com/2026/12/19/motociclista-resulta-gravemente-lesionada-tras-colisionar-contra-camioneta-en-amatlan/",
+      "fecha": "2026-12-19 21:48",
+      "url": "https://golpepolitico.com/2026/12/19/tuxpan-recibe-la-gran-final-del-serial-de-pesca-de-veracruz-con-el-torneo-de-robalo-2026/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "PrevÃ©n cielo mayormente nublado, lloviznas y rachas de Norte de hasta 50 km/h en la regiÃ³n CardelÂ",
+      "titulo": "Irán amenaza a Estados Unidos con mayores pérdidas si Trump reanuda la guerra",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://golpepolitico.com/2026/12/19/preven-cielo-mayormente-nublado-lloviznas-y-rachas-de-norte-de-hasta-50-km-h-en-la-region-cardel/",
+      "fecha": "2026-12-19 21:48",
+      "url": "https://golpepolitico.com/2026/12/19/iran-amenaza-a-estados-unidos-con-mayores-perdidas-si-trump-reanuda-la-guerra/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Colisión entre dos vehículos provoca incendio en la entrada a Ciudad Cardel",
+      "titulo": "México pide esclarecer muerte de Silverio Villegas durante operativo migratorio en EU",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://golpepolitico.com/2026/12/19/colision-entre-dos-vehiculos-provoca-incendio-en-la-entrada-a-ciudad-cardel/",
+      "fecha": "2026-12-19 21:48",
+      "url": "https://golpepolitico.com/2026/12/19/mexico-pide-esclarecer-muerte-de-silverio-villegas-durante-operativo-migratorio-en-eu/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Prevén lluvias vespertinas para este sábado en Xalapa",
+      "titulo": "Combate a la extorsión en Veracruz: dos personas vinculadas a proceso en Acayucan y Pacho Viejo",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://golpepolitico.com/2026/12/19/preven-lluvias-vespertinas-para-este-sabado-en-xalapa/",
+      "fecha": "2026-12-19 21:48",
+      "url": "https://golpepolitico.com/2026/12/19/combate-a-la-extorsion-en-veracruz-dos-personas-vinculadas-a-proceso-en-acayucan-y-pacho-viejo/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Rafa Fararoni: Un año resolviendo en San Andrés Tuxtla",
+      "titulo": "Vuelca camión cañero en la curva de incorporación a la autopista Veracruz–Cardel",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://golpepolitico.com/2026/12/19/rafa-fararoni-un-ano-resolviendo-en-san-andres-tuxtla/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Gobernar es cumplir con la ciudadanía: Daniel Baizabal González",
-      "fuente": "Golpe Politico",
-      "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://golpepolitico.com/2026/12/19/gobernar-es-cumplir-con-la-ciudadania-daniel-baizabal-gonzalez/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Amnistía Internacional exige a México a proteger a las mujeres buscadoras",
-      "fuente": "Golpe Politico",
-      "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://golpepolitico.com/2026/12/19/amnistia-internacional-exige-a-mexico-a-proteger-a-las-mujeres-buscadoras/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Señalan a Rusia de reclutar a menores para envenenar y asesinar a soldados ucranianos",
-      "fuente": "Golpe Politico",
-      "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://golpepolitico.com/2026/12/19/senalan-a-rusia-de-reclutar-a-menores-para-envenenar-y-asesinar-a-soldados-ucranianos/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Jubilados de las secciones  10 y 23 piden cuentas claras",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/jubilados-de-las-secciones-10-y-23-piden-cuentas-claras/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Emprendedores dejaron  de pagar 216 mil pesos  por espacios de venta  durante 2026: Regidor",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/emprendedores-dejaron-de-pagar-216-mil-pesos-por-espacios-de-venta-durante-2026-regidor/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Alumnos del CAM 26  participan en La Rama",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/alumnos-del-cam-26-participan-en-la-rama/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Empresas que incumplan  con el aguinaldo pueden  enfrentar multas; trabajadores  tienen derecho a reclamar",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/empresas-que-incumplan-con-el-aguinaldo-pueden-enfrentar-multas-trabajadores-tienen-derecho-a-reclamar/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Vecinos de la López Mateos celebran nueva cancha",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/vecinos-de-la-lopez-mateos-celebran-nueva-cancha/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Inauguran cancha deportiva rehabilitada en la colonia Adolfo López Mateos",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/inauguran-cancha-deportiva-rehabilitada-en-la-colonia-adolfo-lopez-mateos/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Capacita Salud a personal  de las 11 jurisdicciones  sanitarias para 2027",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/capacita-salud-a-personal-de-las-11-jurisdicciones-sanitarias-para-2027/",
-      "imagen": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Rosa Aurora Rodríguez Caamaño obtiene doctorado en Administración",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/rosa-aurora-rodriguez-caamano-obtiene-doctorado-en-administracion/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Facilitan el cruce de río de comunidades  rurales con panguita",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-19 17:25",
-      "url": "https://liberal.com.mx/facilitan-el-cruce-de-rio-de-comunidades-rurales-con-panguita/",
+      "fecha": "2026-12-19 21:48",
+      "url": "https://golpepolitico.com/2026/12/19/vuelca-camion-canero-en-la-curva-de-incorporacion-a-la-autopista-veracruz-cardel/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     }
