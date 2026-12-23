@@ -1,10 +1,118 @@
 {
   "coatzacoalcos": [
     {
+      "titulo": "Colapsan más de 200 metros de caminos artesanales;  denuncian cobros irregulares",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://liberal.com.mx/colapsan-mas-de-200-metros-de-caminos-artesanales-denuncian-cobros-irregulares/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Módulo móvil del INE  visitará 3 comunidades antes de suspender  actividades por Navidad",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://liberal.com.mx/modulo-movil-del-ine-visitara-3-comunidades-antes-de-suspender-actividades-por-navidad/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "IA, HASTA EN LA SOPA",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://liberal.com.mx/ia-hasta-en-la-sopa/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Nuevo ataque armado en  Acayucan; indagan posible  extorsión contra establecimiento",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://liberal.com.mx/nuevo-ataque-armado-en-acayucan-indagan-posible-extorsion-contra-establecimiento/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Bala perdida destapa  irregularidad en cantina",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://liberal.com.mx/bala-perdida-destapa-irregularidad-en-cantina/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "¡DA CLIC PARA LEER NUESTRA EDICIÓN DEL DÍA!",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://liberal.com.mx/da-clic-para-leer-nuestra-edicion-del-dia/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Vladímir González rinde su  primer informe de gobierno",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://liberal.com.mx/vladimir-gonzalez-rinde-su-primer-informe-de-gobierno/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "PC activa Alerta Gris;  prevé Nochebuena y  Navidad frías en Veracruz",
+      "fuente": "Liberal Coatza",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://liberal.com.mx/pc-activa-alerta-gris-preve-nochebuena-y-navidad-frias-en-veracruz/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Gobierno de Veracruz coordina atención a víctimas de accidente entre autobuses de transporte público",
+      "fuente": "Municipio Sur",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://municipiosur.com/2026/12/23/gobierno-de-veracruz-coordina-atencion-a-victimas-de-accidente-entre-autobuses-de-transporte-publico/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Jacqueline Ovalle estaría muy cerca de llegar al América Femenil",
+      "fuente": "Municipio Sur",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://municipiosur.com/2026/12/23/jacqueline-ovalle-estaria-muy-cerca-de-llegar-al-america-femenil/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "América se corona bicampeón de la Liga MX Femenil tras derrotar 3-3 (7-5) a Rayadas",
+      "fuente": "Municipio Sur",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://municipiosur.com/2026/12/23/america-se-corona-bicampeon-de-la-liga-mx-femenil-tras-derrotar-3-3-7-5-a-rayadas/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Equipo médico Maradona es sentenciado a 10 años de prisión por su muerte",
+      "fuente": "Municipio Sur",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://municipiosur.com/2026/12/23/equipo-medico-maradona-es-sentenciado-a-10-anos-de-prision-por-su-muerte/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
       "titulo": "Reportan el lamentable fallecimiento del icónico actor Clint Eastwood a los 96 años",
       "fuente": "Municipio Sur",
       "categoria": "coatzacoalcos",
-      "fecha": "2026-12-23 14:34",
+      "fecha": "2026-12-23 23:37",
       "url": "https://municipiosur.com/2026/12/23/reportan-el-lamentable-fallecimiento-del-iconico-actor-clint-eastwood-a-los-96-anos/",
       "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
       "prioridad": 1
@@ -12,146 +120,236 @@
   ],
   "veracruz": [
     {
-      "titulo": "Aumentarán la plantilla de Tránsito Municipal un 30%",
+      "titulo": "17 alcaldes del PT se unen a Morena, indica dirigente",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-23 14:34",
-      "url": "https://jornadaveracruz.com.mx/aumentaran-agentes-transito-municipal-veracruz/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
+      "fecha": "2026-12-23 23:37",
+      "url": "https://jornadaveracruz.com.mx/17-alcaldes-pt-se-suman-a-morena-veracruz/",
+      "imagen": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800",
+      "prioridad": 2
     },
     {
-      "titulo": "Portada del 23 de diciembre de 2026",
+      "titulo": "Ayuntamiento de Martínez de la Torre suspenderá labores el 25 de diciembre",
+      "fuente": "Golpe Politico",
+      "categoria": "veracruz",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://golpepolitico.com/2026/12/23/ayuntamiento-de-martinez-de-la-torre-suspendera-labores-el-25-de-diciembre/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 2
+    },
+    {
+      "titulo": "Siguen en aprietos por cierre de guarderías en Coatzacoalcos",
+      "fuente": "Golpe Politico",
+      "categoria": "veracruz",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://golpepolitico.com/2026/12/23/siguen-en-aprietos-por-cierre-de-guarderias-en-coatzacoalcos/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 2
+    },
+    {
+      "titulo": "Ayuntamiento supervisa 48 carnicerías de Xalapa para garantizar condiciones sanitarias",
+      "fuente": "Golpe Politico",
+      "categoria": "veracruz",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://golpepolitico.com/2026/12/23/ayuntamiento-supervisa-48-carnicerias-de-xalapa-para-garantizar-condiciones-sanitarias/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 2
+    },
+    {
+      "titulo": "“Cerdito Boy” se compromete a pagar gastos médicos de taxista que atropelló en Coatzacoalcos",
+      "fuente": "Golpe Politico",
+      "categoria": "veracruz",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://golpepolitico.com/2026/12/23/cerdito-boy-se-compromete-a-pagar-gastos-medicos-de-taxista-que-atropello-en-coatzacoalcos/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 2
+    },
+    {
+      "titulo": "Grupo La Promesa ofrece cuernitos navideños para sostener su albergue en Coatzacoalcos",
+      "fuente": "Golpe Politico",
+      "categoria": "veracruz",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://golpepolitico.com/2026/12/23/grupo-la-promesa-ofrece-cuernitos-navidenos-para-sostener-su-albergue-en-coatzacoalcos/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 2
+    },
+    {
+      "titulo": "Alcaldesa Rosa María Hernández Espejo expresa solidaridad con familias afectadas por accidente en la carretera Veracruz-",
+      "fuente": "Golpe Politico",
+      "categoria": "veracruz",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://golpepolitico.com/2026/12/23/alcaldesa-rosa-maria-hernandez-espejo-expresa-solidaridad-con-familias-afectadas-por-accidente-en-la-carretera-veracruz-xalapa/",
+      "imagen": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800",
+      "prioridad": 2
+    },
+    {
+      "titulo": "Xalapa suspenderá la recolección de basura el 25 de diciembre y el 1 de enero",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-23 14:34",
-      "url": "https://jornadaveracruz.com.mx/portada-del-23-de-diciembre-de-2026/",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://jornadaveracruz.com.mx/xalapa-suspende-recoleccion-basura-navidad-ano-nuevo/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Contraportada del 23 de diciembre de 2026",
+      "titulo": "Disminuyen casi 50% los casos de extorsión en Veracruz",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-23 14:34",
-      "url": "https://jornadaveracruz.com.mx/contraportada-del-23-de-diciembre-de-2026/",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://jornadaveracruz.com.mx/disminuyen-casi-50-los-casos-de-extorsion-en-veracruz/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Pavimentan calle Oaxaca tras 50 años de espera en Poza Rica",
+      "titulo": "Obtiene amparo exfiscal yunista; podría continuar su proceso desde su domicilio",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-23 14:34",
-      "url": "https://jornadaveracruz.com.mx/pavimentacion-calle-oaxaca-fausto-davila-poza-rica/",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://jornadaveracruz.com.mx/amparo-exfiscal-veracruz-prision-preventiva/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "¿Y si Cuba se anexara a México?",
+      "titulo": "Árbol de la Ausencia en Veracruz",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-23 14:34",
-      "url": "https://jornadaveracruz.com.mx/cuba-anexion-mexico-integracion-federal/",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://jornadaveracruz.com.mx/arbol-de-la-ausencia-en-veracruz/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Rescatan a Orizabeña del volcán",
+      "titulo": "Con posada, reconocen labor de pueblos de La Perla en conservación de bosques",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-23 14:34",
-      "url": "https://jornadaveracruz.com.mx/rescate-montanista-orizabena-pico-de-orizaba/",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://jornadaveracruz.com.mx/conservacion-bosques-comunidad-potrero-nuevo-la-perla/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Desembocadura de los ríos en la región norte, zona de concentración de delfines",
+      "titulo": "Se deslinda Montañeses FC Orizaba de jugador que amañaba los partidos",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-23 14:34",
-      "url": "https://jornadaveracruz.com.mx/desembocaduras-rios-concentran-delfines-norte-veracruz/",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://jornadaveracruz.com.mx/federacion-mexicana-futbol-sanciona-amano-partidos/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Proponen eliminar restricciones para acceder a pensiones por concubinato y viudez",
+      "titulo": "Retiran antimonumenta en Veracruz",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-23 14:34",
-      "url": "https://jornadaveracruz.com.mx/iniciativa-pensiones-viudez-concubinato-imss-issste/",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://jornadaveracruz.com.mx/retiran-antimonumenta-plaza-soberania-veracruz/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Escala tensión entre China y Japón; imponen multas millonarias por tráfico de galio",
-      "fuente": "Golpe Politico",
+      "titulo": "Cierre de tres guarderías subrogadas desata quejas",
+      "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-23 14:34",
-      "url": "https://golpepolitico.com/2026/12/23/escala-tension-entre-china-y-japon-imponen-multas-millonarias-por-trafico-de-galio/",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://jornadaveracruz.com.mx/cierre-guarderias-imss-coatzacoalcos/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Inflación supera las expectativas y alcanza su nivel más alto en más de dos años",
+      "titulo": "Familiares de lesionados en choque de autobuses reclaman que aseguradoras cubran gastos médicos",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-23 14:34",
-      "url": "https://golpepolitico.com/2026/12/23/inflacion-supera-las-expectativas-y-alcanza-su-nivel-mas-alto-en-mas-de-dos-anos/",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://golpepolitico.com/2026/12/23/familiares-de-lesionados-en-choque-de-autobuses-reclaman-que-aseguradoras-cubran-gastos-medicos/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Año Nuevo… y en el INE nada cambiará",
+      "titulo": "Captan robo a negocio Pinfer en Veracruz; solicitan ayuda para identificar al ladrón",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-23 14:34",
-      "url": "https://golpepolitico.com/2026/12/23/ano-nuevo-y-en-el-ine-nada-cambiara/",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://golpepolitico.com/2026/12/23/captan-robo-a-negocio-pinfer-en-veracruz-solicitan-ayuda-para-identificar-al-ladron/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Va Monreal por la reelección en 2027",
+      "titulo": "Hallan hombre sin vida en casa del centro de Xalapa",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-23 14:34",
-      "url": "https://golpepolitico.com/2026/12/23/va-monreal-por-la-reeleccion-en-2027/",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://golpepolitico.com/2026/12/23/hallan-hombre-sin-vida-en-casa-del-centro-de-xalapa/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Alito presenta queja en su propia oficina",
-      "fuente": "Golpe Politico",
+      "titulo": "Colapsan más de 200 metros de caminos artesanales;  denuncian cobros irregulares",
+      "fuente": "Liberal del Sur",
       "categoria": "veracruz",
-      "fecha": "2026-12-23 14:34",
-      "url": "https://golpepolitico.com/2026/12/23/alito-presenta-queja-en-su-propia-oficina/",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://liberal.com.mx/colapsan-mas-de-200-metros-de-caminos-artesanales-denuncian-cobros-irregulares/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Vuelca Jetta tras chocar contra motocicleta y taxi en Xalapa; detienen al conductor",
-      "fuente": "Golpe Politico",
+      "titulo": "Módulo móvil del INE  visitará 3 comunidades antes de suspender  actividades por Navidad",
+      "fuente": "Liberal del Sur",
       "categoria": "veracruz",
-      "fecha": "2026-12-23 14:34",
-      "url": "https://golpepolitico.com/2026/12/22/vuelca-jetta-tras-chocar-contra-motocicleta-y-taxi-en-xalapa-detienen-al-conductor/",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://liberal.com.mx/modulo-movil-del-ine-visitara-3-comunidades-antes-de-suspender-actividades-por-navidad/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Cercanía y atención ciudadana, ejes de trabajo de la Subsecretaría de Gobierno de Veracruz",
-      "fuente": "Golpe Politico",
+      "titulo": "IA, HASTA EN LA SOPA",
+      "fuente": "Liberal del Sur",
       "categoria": "veracruz",
-      "fecha": "2026-12-23 14:34",
-      "url": "https://golpepolitico.com/2026/12/22/cercania-y-atencion-ciudadana-ejes-de-trabajo-de-la-subsecretaria-de-gobierno-de-veracruz/",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://liberal.com.mx/ia-hasta-en-la-sopa/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "América consigue su primer bicampeonato en la Liga Femenil",
-      "fuente": "Golpe Politico",
+      "titulo": "Nuevo ataque armado en  Acayucan; indagan posible  extorsión contra establecimiento",
+      "fuente": "Liberal del Sur",
       "categoria": "veracruz",
-      "fecha": "2026-12-23 14:34",
-      "url": "https://golpepolitico.com/2026/12/22/america-consigue-su-primer-bicampeonato-en-la-liga-femenil/",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://liberal.com.mx/nuevo-ataque-armado-en-acayucan-indagan-posible-extorsion-contra-establecimiento/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Bala perdida destapa  irregularidad en cantina",
+      "fuente": "Liberal del Sur",
+      "categoria": "veracruz",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://liberal.com.mx/bala-perdida-destapa-irregularidad-en-cantina/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "¡DA CLIC PARA LEER NUESTRA EDICIÓN DEL DÍA!",
+      "fuente": "Liberal del Sur",
+      "categoria": "veracruz",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://liberal.com.mx/da-clic-para-leer-nuestra-edicion-del-dia/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Vladímir González rinde su  primer informe de gobierno",
+      "fuente": "Liberal del Sur",
+      "categoria": "veracruz",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://liberal.com.mx/vladimir-gonzalez-rinde-su-primer-informe-de-gobierno/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "PC activa Alerta Gris;  prevé Nochebuena y  Navidad frías en Veracruz",
+      "fuente": "Liberal del Sur",
+      "categoria": "veracruz",
+      "fecha": "2026-12-23 23:37",
+      "url": "https://liberal.com.mx/pc-activa-alerta-gris-preve-nochebuena-y-navidad-frias-en-veracruz/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     }
