@@ -1,183 +1,57 @@
 {
   "coatzacoalcos": [
     {
-      "titulo": "Pedro Miguel Rosaldo García inauguró la Villa Navideña en el parque Central Miguel Hidalgo, uno de los principales atrac",
+      "titulo": "Reportan el lamentable fallecimiento del icónico actor Clint Eastwood a los 96 años",
       "fuente": "Municipio Sur",
       "categoria": "coatzacoalcos",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://municipiosur.com/2026/12/22/pedro-miguel-rosaldo-garcia-inauguro-la-villa-navidena-en-el-parque-central-miguel-hidalgo-uno-de-los-principales-atractivos-de-navicoatza-2026-el-presidente-municipal-invito-a-las-familias-a-aprove/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 2
-    },
-    {
-      "titulo": "León y la fábrica de Navidad",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/leon-y-la-fabrica-de-navidad/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Cientos de familias disfrutan  de la Villa Navideña en Coatza",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/cientos-de-familias-disfrutan-de-la-villa-navidena-en-coatza/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Pasamos de ser ejemplo de endeudamiento a ser ejemplo de disciplina",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/pasamos-de-ser-ejemplo-de-endeudamiento-a-ser-ejemplo-de-disciplina/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "2026: Un año para celebrar la cultura y la literatura",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/2026-un-ano-para-celebrar-la-cultura-y-la-literatura/",
-      "imagen": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "¡DA CLIC PARA LEER NUESTRA EDICIÓN DEL DÍA!",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/da-clic-para-leer-nuestra-edicion-del-dia/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Presidenta Claudia Sheinbaum  inaugura Hospital Regional Docente  del IMSS Bienestar de Tepic",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/presidenta-claudia-sheinbaum-inaugura-hospital-regional-docente-del-imss-bienestar-de-tepic/",
-      "imagen": "https://images.unsplash.com/photo-1542596594-649edbc13630?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Presentan el poemario  “Intimidad Poética”, una  historia que nació entre  versos y la radio",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/presentan-el-poemario-intimidad-poetica-una-historia-que-nacio-entre-versos-y-la-radio/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "En seis meses los busco, la  última promesa de Abraham",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/en-seis-meses-los-busco-la-ultima-promesa-de-abraham/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Con taparroscas  y mucho corazón",
-      "fuente": "Liberal Coatza",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/con-taparroscas-y-mucho-corazon/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "El puerto de Veracruz se viste de fiesta para Despedir el Año Viejo",
-      "fuente": "Municipio Sur",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://municipiosur.com/2026/12/22/el-puerto-de-veracruz-se-viste-de-fiesta-para-despedir-el-ano-viejo/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "En Acajete, Abrigando Corazones protege a niñas y niños del frío",
-      "fuente": "Municipio Sur",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://municipiosur.com/2026/12/22/en-acajete-abrigando-corazones-protege-a-ninas-y-ninos-del-frio/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "CAEV celebra su Cuarta Sesión Ordinaria y autoriza el Pago Anual Anticipado de Agua 2027",
-      "fuente": "Municipio Sur",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://municipiosur.com/2026/12/22/caev-celebra-su-cuarta-sesion-ordinaria-y-autoriza-el-pago-anual-anticipado-de-agua-2027/",
-      "imagen": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Establecen acuerdos para prevenir y atender la desnutrición infantil en seis municipios",
-      "fuente": "Municipio Sur",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://municipiosur.com/2026/12/22/establecen-acuerdos-para-prevenir-y-atender-la-desnutricion-infantil-en-seis-municipios/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Entre seis y hasta nueve horas permanecieron varados automovilistas que circularon durante por la autopista La Tinaja–Is",
-      "fuente": "Municipio Sur",
-      "categoria": "coatzacoalcos",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://municipiosur.com/2026/12/22/entre-seis-y-hasta-nueve-horas-permanecieron-varados-automovilistas-que-circularon-durante-por-la-autopista-la-tinaja-isla-a-la-altura-de-la-caseta-de-cosamaloapan-entre-los-afectados-habia/",
+      "fecha": "2026-12-23 14:34",
+      "url": "https://municipiosur.com/2026/12/23/reportan-el-lamentable-fallecimiento-del-iconico-actor-clint-eastwood-a-los-96-anos/",
       "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
       "prioridad": 1
     }
   ],
   "veracruz": [
     {
-      "titulo": "¡Qué vueltas da la política! Alcaldesa de Lerdo de Tejada señala a Vicente Aguilar tras sumarse a Morena",
-      "fuente": "Golpe Politico",
+      "titulo": "Aumentarán la plantilla de Tránsito Municipal un 30%",
+      "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://golpepolitico.com/2026/12/22/que-vueltas-da-la-politica-alcaldesa-de-lerdo-de-tejada-senala-a-vicente-aguilar-tras-sumarse-a-morena/",
-      "imagen": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800",
-      "prioridad": 2
-    },
-    {
-      "titulo": "Moderniza Ayuntamiento de La Antigua su cartografía urbana con drones y tecnología digital",
-      "fuente": "Golpe Politico",
-      "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://golpepolitico.com/2026/12/22/moderniza-ayuntamiento-de-la-antigua-su-cartografia-urbana-con-drones-y-tecnologia-digital/",
+      "fecha": "2026-12-23 14:34",
+      "url": "https://jornadaveracruz.com.mx/aumentaran-agentes-transito-municipal-veracruz/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 2
+      "prioridad": 1
     },
     {
-      "titulo": "Ahora que viste de guinda, en Apazapan le preguntan a la alcaldesa qué hará con el Palacio pintado de colores petistas",
-      "fuente": "Golpe Politico",
+      "titulo": "Portada del 23 de diciembre de 2026",
+      "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://golpepolitico.com/2026/12/22/ahora-que-viste-de-guinda-en-apazapan-le-preguntan-a-la-alcaldesa-que-hara-con-el-palacio-pintado-de-colores-petistas/",
-      "imagen": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800",
-      "prioridad": 2
+      "fecha": "2026-12-23 14:34",
+      "url": "https://jornadaveracruz.com.mx/portada-del-23-de-diciembre-de-2026/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
     },
     {
-      "titulo": "Se suman a Morena 17 alcaldes de Veracruz; vienen más incorporaciones: Laura Yazmín Ugalde",
-      "fuente": "Golpe Politico",
+      "titulo": "Contraportada del 23 de diciembre de 2026",
+      "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://golpepolitico.com/2026/12/22/se-suman-a-morena-17-alcaldes-de-veracruz-vienen-mas-incorporaciones-laura-yazmin-ugalde/",
-      "imagen": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800",
-      "prioridad": 2
+      "fecha": "2026-12-23 14:34",
+      "url": "https://jornadaveracruz.com.mx/contraportada-del-23-de-diciembre-de-2026/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Pavimentan calle Oaxaca tras 50 años de espera en Poza Rica",
+      "fuente": "Jornada Veracruz",
+      "categoria": "veracruz",
+      "fecha": "2026-12-23 14:34",
+      "url": "https://jornadaveracruz.com.mx/pavimentacion-calle-oaxaca-fausto-davila-poza-rica/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
     },
     {
       "titulo": "¿Y si Cuba se anexara a México?",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
+      "fecha": "2026-12-23 14:34",
       "url": "https://jornadaveracruz.com.mx/cuba-anexion-mexico-integracion-federal/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
@@ -186,7 +60,7 @@
       "titulo": "Rescatan a Orizabeña del volcán",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
+      "fecha": "2026-12-23 14:34",
       "url": "https://jornadaveracruz.com.mx/rescate-montanista-orizabena-pico-de-orizaba/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
@@ -195,7 +69,7 @@
       "titulo": "Desembocadura de los ríos en la región norte, zona de concentración de delfines",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
+      "fecha": "2026-12-23 14:34",
       "url": "https://jornadaveracruz.com.mx/desembocaduras-rios-concentran-delfines-norte-veracruz/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
@@ -204,188 +78,80 @@
       "titulo": "Proponen eliminar restricciones para acceder a pensiones por concubinato y viudez",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
+      "fecha": "2026-12-23 14:34",
       "url": "https://jornadaveracruz.com.mx/iniciativa-pensiones-viudez-concubinato-imss-issste/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Mantener un restaurante es “enfrentar dificultades todos los días”, dice Canirac",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://jornadaveracruz.com.mx/restaurantes-orizaba-dificultades-cierre-negocios-2026/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Precio de viviendas complica a trabajadores obtener los créditos de Infonavit en Orizaba",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://jornadaveracruz.com.mx/precio-vivienda-creditos-infonavit-orizaba/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Linchamiento en Oteapan, tras intento de robo: FGE",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://jornadaveracruz.com.mx/linchamiento-oteapan-veracruz-intento-robo/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Investigadores monitorean murciélagos vampiro en Parque del Pico de Orizaba",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://jornadaveracruz.com.mx/investigan-murcielagos-vampiro-pico-de-orizaba/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Transportistas de Orizaba reclaman mayor seguridad e inversión en carreteras locales",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://jornadaveracruz.com.mx/transportistas-exigen-seguridad-carreteras-cordoba-orizaba/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Cadena de choques colapsa la autopista entre Maltrata y Amatlán de los Reyes",
+      "titulo": "Escala tensión entre China y Japón; imponen multas millonarias por tráfico de galio",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://golpepolitico.com/2026/12/22/cadena-de-choques-colapsa-la-autopista-entre-maltrata-y-amatlan-de-los-reyes/",
+      "fecha": "2026-12-23 14:34",
+      "url": "https://golpepolitico.com/2026/12/23/escala-tension-entre-china-y-japon-imponen-multas-millonarias-por-trafico-de-galio/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Abrigando Corazones protege a acajetenses",
+      "titulo": "Inflación supera las expectativas y alcanza su nivel más alto en más de dos años",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://golpepolitico.com/2026/12/22/abrigando-corazones-protege-a-acajetenses/",
+      "fecha": "2026-12-23 14:34",
+      "url": "https://golpepolitico.com/2026/12/23/inflacion-supera-las-expectativas-y-alcanza-su-nivel-mas-alto-en-mas-de-dos-anos/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "El puerto de Veracruz se alista para despedir el Año Viejo con música y baile",
+      "titulo": "Año Nuevo… y en el INE nada cambiará",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://golpepolitico.com/2026/12/22/el-puerto-de-veracruz-se-alista-para-despedir-el-ano-viejo-con-musica-y-baile/",
-      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "fecha": "2026-12-23 14:34",
+      "url": "https://golpepolitico.com/2026/12/23/ano-nuevo-y-en-el-ine-nada-cambiara/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Este domingo se llevará a cabo el Festival de la Cultura para el Bienestar Animal en Coatepec",
+      "titulo": "Va Monreal por la reelección en 2027",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://golpepolitico.com/2026/12/22/este-domingo-se-llevara-a-cabo-el-festival-de-la-cultura-para-el-bienestar-animal-en-coatepec/",
-      "imagen": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=800",
+      "fecha": "2026-12-23 14:34",
+      "url": "https://golpepolitico.com/2026/12/23/va-monreal-por-la-reeleccion-en-2027/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Fiscalía de Veracruz logra 144 vinculaciones a proceso en una semana",
+      "titulo": "Alito presenta queja en su propia oficina",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://golpepolitico.com/2026/12/22/fiscalia-de-veracruz-logra-144-vinculaciones-a-proceso-en-una-semana/",
+      "fecha": "2026-12-23 14:34",
+      "url": "https://golpepolitico.com/2026/12/23/alito-presenta-queja-en-su-propia-oficina/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Tras enfrentamiento en Tempoal, Fiscalía cateó presunta casa de seguridad",
+      "titulo": "Vuelca Jetta tras chocar contra motocicleta y taxi en Xalapa; detienen al conductor",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://golpepolitico.com/2026/12/22/tras-enfrentamiento-en-tempoal-fiscalia-cateo-presunta-casa-de-seguridad/",
+      "fecha": "2026-12-23 14:34",
+      "url": "https://golpepolitico.com/2026/12/22/vuelca-jetta-tras-chocar-contra-motocicleta-y-taxi-en-xalapa-detienen-al-conductor/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "León y la fábrica de Navidad",
-      "fuente": "Liberal del Sur",
+      "titulo": "Cercanía y atención ciudadana, ejes de trabajo de la Subsecretaría de Gobierno de Veracruz",
+      "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/leon-y-la-fabrica-de-navidad/",
+      "fecha": "2026-12-23 14:34",
+      "url": "https://golpepolitico.com/2026/12/22/cercania-y-atencion-ciudadana-ejes-de-trabajo-de-la-subsecretaria-de-gobierno-de-veracruz/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Cientos de familias disfrutan  de la Villa Navideña en Coatza",
-      "fuente": "Liberal del Sur",
+      "titulo": "América consigue su primer bicampeonato en la Liga Femenil",
+      "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/cientos-de-familias-disfrutan-de-la-villa-navidena-en-coatza/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Pasamos de ser ejemplo de endeudamiento a ser ejemplo de disciplina",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/pasamos-de-ser-ejemplo-de-endeudamiento-a-ser-ejemplo-de-disciplina/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "2026: Un año para celebrar la cultura y la literatura",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/2026-un-ano-para-celebrar-la-cultura-y-la-literatura/",
-      "imagen": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "¡DA CLIC PARA LEER NUESTRA EDICIÓN DEL DÍA!",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/da-clic-para-leer-nuestra-edicion-del-dia/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Presidenta Claudia Sheinbaum  inaugura Hospital Regional Docente  del IMSS Bienestar de Tepic",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/presidenta-claudia-sheinbaum-inaugura-hospital-regional-docente-del-imss-bienestar-de-tepic/",
-      "imagen": "https://images.unsplash.com/photo-1542596594-649edbc13630?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Presentan el poemario  “Intimidad Poética”, una  historia que nació entre  versos y la radio",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/presentan-el-poemario-intimidad-poetica-una-historia-que-nacio-entre-versos-y-la-radio/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "En seis meses los busco, la  última promesa de Abraham",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/en-seis-meses-los-busco-la-ultima-promesa-de-abraham/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Con taparroscas  y mucho corazón",
-      "fuente": "Liberal del Sur",
-      "categoria": "veracruz",
-      "fecha": "2026-12-22 23:37",
-      "url": "https://liberal.com.mx/con-taparroscas-y-mucho-corazon/",
+      "fecha": "2026-12-23 14:34",
+      "url": "https://golpepolitico.com/2026/12/22/america-consigue-su-primer-bicampeonato-en-la-liga-femenil/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     }
