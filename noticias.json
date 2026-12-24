@@ -1,193 +1,211 @@
 {
   "coatzacoalcos": [
     {
-      "titulo": "¡¡Cancha Deportiva!!",
+      "titulo": "Invita SECVER a disfrutar de exposiciones durante las vacaciones en Veracruz, Boca del Río y Tlacotalpan",
       "fuente": "Municipio Sur",
       "categoria": "coatzacoalcos",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://municipiosur.com/2026/12/24/cancha-deportiva/",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://municipiosur.com/2026/12/24/invita-secver-a-disfrutar-de-exposiciones-durante-las-vacaciones-en-veracruz-boca-del-rio-y-tlacotalpan/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Caravana Abrigando Corazones acerca vacunación gratuita a Tatatila y Tlacolulan",
+      "fuente": "Municipio Sur",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://municipiosur.com/2026/12/24/caravana-abrigando-corazones-acerca-vacunacion-gratuita-a-tatatila-y-tlacolulan/",
+      "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "El dirigente taxista Carlos Osorio Miguel, de 42 años, fue asesinado a balazos mientras conducía una unidad del transpor",
+      "fuente": "Municipio Sur",
+      "categoria": "coatzacoalcos",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://municipiosur.com/2026/12/24/el-dirigente-taxista-carlos-osorio-miguel-de-42-anos-fue-asesinado-a-balazos-mientras-conducia-una-unidad-del-transporte-publico-en-el-barrio-canapa-en-el-municipio-de-sayula-de-aleman-al-sur-de-v/",
       "imagen": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800",
       "prioridad": 1
     }
   ],
   "veracruz": [
     {
-      "titulo": "17 alcaldes del PT se unen a Morena, indica dirigente",
+      "titulo": "Supervisó el ayuntamiento a 48 carnicerías durante 2026 mediante programa sanitario",
       "fuente": "Jornada Veracruz",
       "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://jornadaveracruz.com.mx/17-alcaldes-pt-se-suman-a-morena-veracruz/",
-      "imagen": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800",
-      "prioridad": 2
-    },
-    {
-      "titulo": "IMSS Veracruz Sur atribuye cierre de tres guarderías de Coatzacoalcos a decisión de los prestadores",
-      "fuente": "Golpe Politico",
-      "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://golpepolitico.com/2026/12/23/imss-veracruz-sur-atribuye-cierre-de-tres-guarderias-de-coatzacoalcos-a-decision-de-los-prestadores/",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://jornadaveracruz.com.mx/supervision-sanitaria-carnicerias-xalapa-2026/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 2
     },
     {
-      "titulo": "Realizan Ayuntamiento de Emiliano Zapata y SEV jornada “Navidad con Vasconcelos”",
+      "titulo": "Construye IMSS centro infantil con capacidad para 110 menores en Coatzacoalcos",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://golpepolitico.com/2026/12/23/realizan-ayuntamiento-de-emiliano-zapata-y-sev-jornada-navidad-con-vasconcelos/",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://golpepolitico.com/2026/12/24/construye-imss-centro-infantil-con-capacidad-para-110-menores-en-coatzacoalcos/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 2
     },
     {
-      "titulo": "Ayuntamiento de Citlaltépetl suspenderá labores por fiestas decembrinas",
+      "titulo": "DIF Córdoba entrega 3 menores a protección infantil de Calcahualco",
+      "fuente": "Jornada Veracruz",
+      "categoria": "veracruz",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://jornadaveracruz.com.mx/dif-cordoba-entrega-3-menores-a-proteccion-infantil-de-calcahualco/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Nueva muerte animal en UMA de Orizaba: león Kovu, tras una cirugía",
+      "fuente": "Jornada Veracruz",
+      "categoria": "veracruz",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://jornadaveracruz.com.mx/nueva-muerte-animal-en-uma-de-orizaba-leon-kovu-tras-una-cirugia/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Familia de Marbella Estefani exige agilizar su búsqueda tras desaparecer en Xalapa",
+      "fuente": "Jornada Veracruz",
+      "categoria": "veracruz",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://jornadaveracruz.com.mx/familia-de-marbella-estefani-exige-agilizar-su-busqueda-tras-desaparecer-en-xalapa/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Disminuyen ventas de productos cárnicos en el mercado Jáuregui pese a fiestas navideñas",
+      "fuente": "Jornada Veracruz",
+      "categoria": "veracruz",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://jornadaveracruz.com.mx/bajan-ventas-carne-mercado-jauregui-xalapa-navidad/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Llama el IMSS a prevenir accidentes en celebraciones",
+      "fuente": "Jornada Veracruz",
+      "categoria": "veracruz",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://jornadaveracruz.com.mx/imss-recomienda-prevenir-accidentes-celebraciones-navidenas/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Instalarán módulo “predial móvil” para facilitar el pago de impuestos de Xalapa",
+      "fuente": "Jornada Veracruz",
+      "categoria": "veracruz",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://jornadaveracruz.com.mx/predial-movil-pago-impuesto-predial-xalapa-2027/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Evento de suradas provocó daños en la infraestructura de la CAEV en Nogales",
+      "fuente": "Jornada Veracruz",
+      "categoria": "veracruz",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://jornadaveracruz.com.mx/surada-dana-equipos-bombeo-caev-nogales/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Exigen justicia por agresiones policiacas de 2015 en Xalapa",
+      "fuente": "Jornada Veracruz",
+      "categoria": "veracruz",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://jornadaveracruz.com.mx/exigen-justicia-agresiones-policiacas-xalapa-2015/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Jubilaciones de diciembre agudizan la falta de maestros en escuelas de Veracruz: SNTE",
+      "fuente": "Jornada Veracruz",
+      "categoria": "veracruz",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://jornadaveracruz.com.mx/falta-maestros-veracruz-jubilaciones-diciembre/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Veracruz atrajo 40 producciones cinematográficas durante 2026: Igor Rojí",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://golpepolitico.com/2026/12/23/ayuntamiento-de-citlaltepetl-suspendera-labores-por-fiestas-decembrinas/",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://golpepolitico.com/2026/12/24/veracruz-atrajo-40-producciones-cinematograficas-durante-2026-igor-roji/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 2
+      "prioridad": 1
     },
     {
-      "titulo": "Anuncia Ayuntamiento de La Antigua jornada de entrega de Cartillas del Servicio Militar Nacional liberadas en el Palacio",
+      "titulo": "Comerciantes de Naolinco esperan repunte en ventas durante temporada navideña",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://golpepolitico.com/2026/12/23/anuncia-ayuntamiento-de-la-antigua-jornada-de-entrega-de-cartillas-del-servicio-militar-nacional-liberadas-en-el-palacio-municipal/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 2
-    },
-    {
-      "titulo": "APUNTES: Sobre el pensamiento de Alan Watts",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://jornadaveracruz.com.mx/apuntes-sobre-el-pensamiento-de-alan-watts/",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://golpepolitico.com/2026/12/24/comerciantes-de-naolinco-esperan-repunte-en-ventas-durante-temporada-navidena/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Xalapa suspenderá la recolección de basura el 25 de diciembre y el 1 de enero",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://jornadaveracruz.com.mx/xalapa-suspende-recoleccion-basura-navidad-ano-nuevo/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Disminuyen casi 50% los casos de extorsión en Veracruz",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://jornadaveracruz.com.mx/disminuyen-casi-50-los-casos-de-extorsion-en-veracruz/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Obtiene amparo exfiscal yunista; podría continuar su proceso desde su domicilio",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://jornadaveracruz.com.mx/amparo-exfiscal-veracruz-prision-preventiva/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Árbol de la Ausencia en Veracruz",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://jornadaveracruz.com.mx/arbol-de-la-ausencia-en-veracruz/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Con posada, reconocen labor de pueblos de La Perla en conservación de bosques",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://jornadaveracruz.com.mx/conservacion-bosques-comunidad-potrero-nuevo-la-perla/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Se deslinda Montañeses FC Orizaba de jugador que amañaba los partidos",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://jornadaveracruz.com.mx/federacion-mexicana-futbol-sanciona-amano-partidos/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Retiran antimonumenta en Veracruz",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://jornadaveracruz.com.mx/retiran-antimonumenta-plaza-soberania-veracruz/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Cierre de tres guarderías subrogadas desata quejas",
-      "fuente": "Jornada Veracruz",
-      "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://jornadaveracruz.com.mx/cierre-guarderias-imss-coatzacoalcos/",
-      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
-      "prioridad": 1
-    },
-    {
-      "titulo": "Se aferran a curul 415 diputados federales; plazo vence el 3 de enero",
+      "titulo": "Autobús Quetzalli pierde el control, derriba dos postes y deja pasajeros golpeados",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://golpepolitico.com/2026/12/24/se-aferran-a-curul-415-diputados-federales-plazo-vence-el-3-de-enero/",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://golpepolitico.com/2026/12/24/autobus-quetzalli-pierde-el-control-derriba-dos-postes-y-deja-pasajeros-golpeados/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Choque entre camionetas deja un conductor lesionado en la carretera Veracruz-El Tejar",
+      "titulo": "Daniel Baizabal comparte mensaje navideño a las familias de Emiliano Zapata",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://golpepolitico.com/2026/12/23/choque-entre-camionetas-deja-un-conductor-lesionado-en-la-carretera-veracruz-el-tejar/",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://golpepolitico.com/2026/12/24/daniel-baizabal-comparte-mensaje-navideno-a-las-familias-de-emiliano-zapata/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Sepultado por su propio camión en La Martinica",
+      "titulo": "Retiran 10 toneladas de cacharros y 28 llantas en colonia de Alvarado",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://golpepolitico.com/2026/12/23/sepultado-por-su-propio-camion-en-la-martinica/",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://golpepolitico.com/2026/12/24/retiran-10-toneladas-de-cacharros-y-28-llantas-en-colonia-de-alvarado/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Tomaba fotos a menor que viajaba en autobús",
+      "titulo": "Asesinan a balazos a dirigente de taxistas de la FATEV en Sayula de Alemán",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://golpepolitico.com/2026/12/23/tomaba-fotos-a-menor-que-viajaba-en-autobus/",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://golpepolitico.com/2026/12/24/asesinan-a-balazos-a-dirigente-de-taxistas-de-la-fatev-en-sayula-de-aleman/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Presenta SIPINNA Xalapa Informe Anual 2026 y resultados del del Programa Municipal de Protección Integral de Niñas, Niño",
+      "titulo": "Registra Veracruz 44 resoluciones judiciales en 24 horas",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://golpepolitico.com/2026/12/23/presenta-sipinna-xalapa-informe-anual-2026-y-resultados-del-del-programa-municipal-de-proteccion-integral-de-ninas-ninos-y-adolescentes/",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://golpepolitico.com/2026/12/24/registra-veracruz-44-resoluciones-judiciales-en-24-horas/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     },
     {
-      "titulo": "Llevan vacunación a Tatatila y Tlacolulan",
+      "titulo": "Incendio consume casi por completo chatarrera en la colonia Nazareth de Las Choapas",
       "fuente": "Golpe Politico",
       "categoria": "veracruz",
-      "fecha": "2026-12-24 14:34",
-      "url": "https://golpepolitico.com/2026/12/23/llevan-vacunacion-a-tatatila-y-tlacolulan/",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://golpepolitico.com/2026/12/24/incendio-consume-casi-por-completo-chatarrera-en-la-colonia-nazareth-de-las-choapas/",
+      "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
+      "prioridad": 1
+    },
+    {
+      "titulo": "Hombre pierde tres dedos tras explosión de cohete en Las Choapas",
+      "fuente": "Golpe Politico",
+      "categoria": "veracruz",
+      "fecha": "2026-12-24 23:19",
+      "url": "https://golpepolitico.com/2026/12/24/hombre-pierde-tres-dedos-tras-explosion-de-cohete-en-las-choapas/",
       "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800",
       "prioridad": 1
     }
